@@ -4,7 +4,7 @@ import streamlit as st
 
 # Dashboard membaca hasil penelitian yang sudah dibuat oleh clustering.py.
 BASE = Path(__file__).resolve().parent
-HASIL = BASE / 'hasil_clustering'
+HASIL = BASE
 FITUR = ['CC', 'MI', 'HV', 'HD', 'HE']
 NAMA = {
     'CC': 'Cyclomatic Complexity', 'MI': 'Maintainability Index',
